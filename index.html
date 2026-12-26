@@ -1,280 +1,137 @@
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Mahyar Ghanbari - Sports Management Researcher and Software Developer">
+<meta name="description" content="Mahyar Ghanbari - Sport Management Researcher and Software Developer">
 <title>Mahyar Ghanbari | Portfolio</title>
 
 <style>
 :root {
-  --bg: #0b1220;
-  --surface: #111d30;
-  --surface2: #17243a;
-  --gold: #d6b76a;
-  --text: #f4f5f7;
-  --muted: #aab5c5;
-  --border: rgba(214,183,106,.22);
+  --bg:#0b1220;
+  --surface:#111d30;
+  --surface2:#17243a;
+  --gold:#d6b76a;
+  --text:#f4f5f7;
+  --muted:#aab5c5;
+  --border:rgba(214,183,106,.22);
 }
-
-* { margin:0; padding:0; box-sizing:border-box; }
-
-html { scroll-behavior:smooth; }
-
-body {
-  background:var(--bg);
-  color:var(--text);
-  font-family:Arial, Helvetica, sans-serif;
-  line-height:1.7;
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  background:var(--bg);color:var(--text);
+  font-family:Arial,Tahoma,sans-serif;line-height:1.8;
 }
-
-a { text-decoration:none; color:inherit; }
-
-.container {
-  width:min(1100px,90%);
-  margin:auto;
-}
-
-header {
-  position:sticky;
-  top:0;
-  z-index:10;
-  background:rgba(11,18,32,.95);
+a{text-decoration:none;color:inherit}
+.container{width:min(1100px,90%);margin:auto}
+header{
+  position:sticky;top:0;z-index:10;
+  background:rgba(11,18,32,.96);
   border-bottom:1px solid var(--border);
   backdrop-filter:blur(12px);
 }
-
-nav {
-  min-height:75px;
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:20px;
+nav{
+  min-height:75px;display:flex;align-items:center;
+  justify-content:space-between;gap:20px;
 }
-
-.logo {
-  font-size:27px;
-  font-weight:bold;
-  color:var(--gold);
-  letter-spacing:2px;
+.logo{font-size:27px;font-weight:bold;color:var(--gold);letter-spacing:2px}
+.nav-links{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+.nav-links a{color:var(--muted);font-size:13px}
+.nav-links a:hover{color:var(--gold)}
+.lang-btn{
+  border:1px solid var(--gold);background:transparent;
+  color:var(--gold);padding:7px 13px;border-radius:5px;
+  cursor:pointer;font-weight:bold;
 }
-
-.nav-links {
-  display:flex;
-  gap:25px;
-  flex-wrap:wrap;
+.hero{min-height:540px;display:flex;align-items:center;padding:85px 0}
+.eyebrow,.section-label{
+  color:var(--gold);font-size:12px;letter-spacing:3px;font-weight:bold;
 }
-
-.nav-links a {
-  color:var(--muted);
-  font-size:13px;
-  transition:.3s;
+.hero h1{font-size:clamp(42px,7vw,76px);line-height:1.2;margin:22px 0}
+.hero h1 span{color:var(--gold)}
+.hero h2{font-size:21px;color:#d4dce8;font-weight:400;margin-bottom:18px}
+.hero p,.section-desc{color:var(--muted);max-width:680px;margin-bottom:28px}
+.btn{
+  display:inline-block;padding:11px 22px;
+  border:1px solid var(--gold);color:var(--gold);
+  border-radius:5px;font-size:13px;margin:4px;
 }
-
-.nav-links a:hover { color:var(--gold); }
-
-.hero {
-  min-height:570px;
-  display:flex;
-  align-items:center;
-  padding:90px 0;
+.btn.primary{background:var(--gold);color:#101827;font-weight:bold}
+section{padding:75px 0}
+.section-title{font-size:32px;margin:8px 0 20px}
+.about-grid{display:grid;grid-template-columns:1.5fr 1fr;gap:25px}
+.panel,.project-card{
+  background:var(--surface);border:1px solid var(--border);
+  border-radius:12px;padding:25px;
 }
-
-.eyebrow {
-  color:var(--gold);
-  font-size:12px;
-  letter-spacing:3px;
-  font-weight:bold;
+.panel p,.project-card p{color:var(--muted)}
+.info-item{padding:12px 0;border-bottom:1px solid var(--border)}
+.info-item:last-child{border:0}
+.info-item strong{display:block;color:var(--gold);font-size:13px}
+.info-item span{color:var(--muted);font-size:14px}
+.projects{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.project-card{transition:.3s;overflow:hidden}
+.project-card:hover{transform:translateY(-4px);border-color:var(--gold)}
+.project-gallery{
+  display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-bottom:20px;
 }
-
-.hero h1 {
-  font-size:clamp(42px,7vw,76px);
-  line-height:1.15;
-  margin:22px 0;
+.project-gallery img{
+  width:100%;height:175px;object-fit:contain;
+  background:#0b1220;border-radius:8px;border:1px solid var(--border);
+  cursor:zoom-in;
 }
-
-.hero h1 span { color:var(--gold); }
-
-.hero h2 {
-  font-size:21px;
-  color:#d4dce8;
-  font-weight:400;
-  margin-bottom:18px;
+.project-gallery img:only-child{grid-column:1/-1}
+.project-card h3{font-size:19px;margin-bottom:10px}
+.project-card p{font-size:14px;margin-bottom:17px}
+.tag{
+  display:inline-block;border:1px solid var(--border);
+  color:var(--gold);padding:4px 10px;border-radius:20px;
+  font-size:11px;margin:3px;
 }
-
-.hero p {
-  max-width:650px;
-  color:var(--muted);
-  margin-bottom:30px;
+.skills{display:flex;flex-wrap:wrap;gap:12px}
+.skill{
+  padding:11px 17px;background:var(--surface);
+  border:1px solid var(--border);border-radius:6px;
+  color:#d9e0eb;font-size:14px;
 }
-
-.btn {
-  display:inline-block;
-  padding:12px 23px;
-  border:1px solid var(--gold);
-  color:var(--gold);
-  border-radius:5px;
-  font-size:13px;
-  transition:.3s;
-}
-
-.btn.primary {
-  background:var(--gold);
-  color:#101827;
-  font-weight:bold;
-}
-
-.btn:hover { transform:translateY(-3px); }
-
-section { padding:85px 0; }
-
-.section-label {
-  color:var(--gold);
-  font-size:12px;
-  letter-spacing:3px;
-  margin-bottom:8px;
-}
-
-.section-title {
-  font-size:32px;
-  margin-bottom:15px;
-}
-
-.section-desc {
-  color:var(--muted);
-  max-width:650px;
-  margin-bottom:35px;
-}
-
-.about-grid {
-  display:grid;
-  grid-template-columns:1.5fr 1fr;
-  gap:35px;
-}
-
-.panel {
-  background:var(--surface);
-  border:1px solid var(--border);
-  border-radius:10px;
-  padding:28px;
-}
-
-.panel p { color:var(--muted); }
-
-.info-item {
-  padding:12px 0;
-  border-bottom:1px solid var(--border);
-}
-
-.info-item:last-child { border:0; }
-
-.info-item strong {
-  display:block;
-  color:var(--gold);
-  font-size:13px;
-}
-
-.info-item span {
-  color:var(--muted);
-  font-size:14px;
-}
-
-.projects {
-  display:grid;
-  grid-template-columns:repeat(2,1fr);
-  gap:22px;
-}
-
-.project-card {
-  background:var(--surface);
-  border:1px solid var(--border);
-  border-radius:10px;
-  padding:27px;
-  transition:.3s;
-}
-
-.project-card:hover {
-  transform:translateY(-5px);
-  border-color:var(--gold);
-}
-
-.project-icon {
-  width:48px;
-  height:48px;
-  display:grid;
-  place-items:center;
-  background:var(--surface2);
-  border-radius:8px;
-  color:var(--gold);
-  font-size:22px;
-  margin-bottom:20px;
-}
-
-.project-card h3 {
-  font-size:19px;
-  margin-bottom:10px;
-}
-
-.project-card p {
-  color:var(--muted);
-  font-size:14px;
-  margin-bottom:18px;
-}
-
-.tag {
-  display:inline-block;
-  border:1px solid var(--border);
-  color:var(--gold);
-  padding:4px 10px;
-  border-radius:20px;
-  font-size:11px;
-  margin:3px;
-}
-
-.skills {
-  display:flex;
-  flex-wrap:wrap;
-  gap:12px;
-}
-
-.skill {
-  padding:12px 18px;
-  background:var(--surface);
-  border:1px solid var(--border);
-  border-radius:6px;
-  color:#d9e0eb;
-  font-size:14px;
-}
-
-.contact-box {
+.contact-box{
   background:linear-gradient(135deg,#15243a,#101827);
-  border:1px solid var(--border);
-  border-radius:12px;
-  padding:40px;
-  text-align:center;
+  border:1px solid var(--border);border-radius:12px;
+  padding:40px;text-align:center;
 }
-
-.contact-box p {
-  color:var(--muted);
-  margin:15px 0 25px;
+.contact-box p{color:var(--muted);margin:15px 0 25px}
+footer{
+  border-top:1px solid var(--border);padding:25px 0;
+  text-align:center;color:var(--muted);font-size:12px;
 }
-
-footer {
-  border-top:1px solid var(--border);
-  padding:25px 0;
-  text-align:center;
-  color:var(--muted);
-  font-size:12px;
+body[dir="rtl"]{font-family:Tahoma,Arial,sans-serif}
+body[dir="rtl"] .eyebrow,
+body[dir="rtl"] .section-label{letter-spacing:0}
+body[dir="rtl"] .nav-links{direction:rtl}
+body[dir="rtl"] .project-card,
+body[dir="rtl"] .panel{text-align:right}
+body[dir="rtl"] .skills{direction:rtl}
+.image-viewer{
+  display:none;position:fixed;inset:0;z-index:100;
+  background:rgba(0,0,0,.92);align-items:center;
+  justify-content:center;padding:20px;
 }
-
-@media(max-width:700px) {
-  .nav-links { gap:10px; }
-  .nav-links a { font-size:11px; }
-  .about-grid,.projects { grid-template-columns:1fr; }
-  .hero { min-height:480px; }
-  section { padding:60px 0; }
-  .section-title { font-size:27px; }
+.image-viewer img{max-width:95%;max-height:85vh;object-fit:contain}
+.image-viewer button{
+  position:absolute;top:20px;right:25px;
+  background:transparent;color:white;border:0;
+  font-size:35px;cursor:pointer;
+}
+@media(max-width:700px){
+  .nav-links{gap:10px}
+  .nav-links a{font-size:11px}
+  .about-grid,.projects{grid-template-columns:1fr}
+  .hero{min-height:460px}
+  section{padding:55px 0}
+  .section-title{font-size:27px}
+  .project-gallery img{height:135px}
+  nav{gap:10px}
 }
 </style>
 </head>
@@ -282,181 +139,225 @@ footer {
 <body>
 
 <header>
-  <div class="container">
-    <nav>
-      <a class="logo" href="#">MG.</a>
-      <div class="nav-links">
-        <a href="#about">About</a>
-        <a href="#projects">Projects</a>
-        <a href="#skills">Skills</a>
-        <a href="#contact">Contact</a>
-      </div>
-    </nav>
-  </div>
+<div class="container">
+<nav>
+<a class="logo" href="#">MG.</a>
+<div class="nav-links">
+<a href="#about" data-en="About" data-fa="درباره من">About</a>
+<a href="#projects" data-en="Projects" data-fa="پروژه‌ها">Projects</a>
+<a href="#skills" data-en="Skills" data-fa="مهارت‌ها">Skills</a>
+<a href="#contact" data-en="Contact" data-fa="ارتباط">Contact</a>
+<button class="lang-btn" onclick="toggleLanguage()">FA | فارسی</button>
+</div>
+</nav>
+</div>
 </header>
 
 <main>
-
 <div class="container">
-  <section class="hero">
-    <div>
-      <div class="eyebrow">PERSONAL PORTFOLIO · 2026</div>
-      <h1>Mahyar <span>Ghanbari</span></h1>
-      <h2>Sports Management Researcher & Software Developer</h2>
-      <p>
-        Exploring the intersection of sports management,
-        technology, data analytics and software development.
-        Building digital tools and practical solutions for
-        research and sports organizations.
-      </p>
-      <a class="btn primary" href="#projects">Explore My Projects</a>
-      <a class="btn" href="#about">About Me</a>
-    </div>
-  </section>
+<section class="hero">
+<div>
+<div class="eyebrow" data-en="PERSONAL PORTFOLIO · 2026" data-fa="پورتفولیوی شخصی · ۲۰۲۶">PERSONAL PORTFOLIO · 2026</div>
+<h1>Mahyar <span>Ghanbari</span></h1>
+<h2 data-en="Sport Management Researcher & Software Developer" data-fa="پژوهشگر مدیریت ورزشی و توسعه‌دهنده نرم‌افزار">Sport Management Researcher & Software Developer</h2>
+<p data-en="Exploring the intersection of sport management, technology, data analytics and software development. Building digital tools and practical solutions for research and sports organizations."
+data-fa="در جست‌وجوی پیوند میان مدیریت ورزشی، فناوری، تحلیل داده و توسعه نرم‌افزار؛ با تمرکز بر طراحی ابزارهای دیجیتال و راهکارهای کاربردی برای پژوهش و سازمان‌های ورزشی.">
+Exploring the intersection of sport management, technology, data analytics and software development.
+</p>
+<a class="btn primary" href="#projects" data-en="Explore My Projects" data-fa="مشاهده پروژه‌ها">Explore My Projects</a>
+<a class="btn" href="#about" data-en="About Me" data-fa="درباره من">About Me</a>
+</div>
+</section>
 </div>
 
 <section id="about">
-  <div class="container">
-    <div class="section-label">ABOUT ME</div>
-    <h2 class="section-title">Professional Profile</h2>
-    <div class="about-grid">
-      <div class="panel">
-        <p>
-          I am a Sports Management researcher with an interest
-          in software development, sports analytics and
-          technology-based solutions.
-        </p>
-        <br>
-        <p>
-          My work focuses on developing practical software
-          applications and applying analytical approaches
-          to challenges in the sports industry.
-        </p>
-      </div>
-      <div class="panel">
-        <div class="info-item">
-          <strong>FIELD</strong>
-          <span>Sports Management</span>
-        </div>
-        <div class="info-item">
-          <strong>EDUCATION</strong>
-          <span>M.Sc. in Sport Management</span>
-        </div>
-        <div class="info-item">
-          <strong>INTERESTS</strong>
-          <span>Sports Analytics & Technology</span>
-        </div>
-        <div class="info-item">
-          <strong>LOCATION</strong>
-          <span>Iran</span>
-        </div>
-      </div>
-    </div>
-  </div>
+<div class="container">
+<div class="section-label" data-en="ABOUT ME" data-fa="درباره من">ABOUT ME</div>
+<h2 class="section-title" data-en="Professional Profile" data-fa="معرفی حرفه‌ای">Professional Profile</h2>
+<div class="about-grid">
+<div class="panel">
+<p data-en="I am a Sport Management researcher interested in software development, sports analytics and technology-based solutions."
+data-fa="من پژوهشگر مدیریت ورزشی هستم و به توسعه نرم‌افزار، تحلیل داده‌های ورزشی و راهکارهای مبتنی بر فناوری علاقه‌مندم.">
+I am a Sport Management researcher interested in software development, sports analytics and technology-based solutions.
+</p>
+<br>
+<p data-en="My work focuses on developing practical software applications and applying analytical approaches to challenges in the sports industry."
+data-fa="فعالیت‌های من بر توسعه نرم‌افزارهای کاربردی و استفاده از روش‌های تحلیلی برای پاسخ به مسائل صنعت ورزش متمرکز است.">
+My work focuses on developing practical software applications and applying analytical approaches to challenges in the sports industry.
+</p>
+</div>
+<div class="panel">
+<div class="info-item"><strong data-en="FIELD" data-fa="حوزه تخصصی">FIELD</strong><span data-en="Sport Management" data-fa="مدیریت ورزشی">Sport Management</span></div>
+<div class="info-item"><strong data-en="EDUCATION" data-fa="تحصیلات">EDUCATION</strong><span data-en="M.Sc. in Sport Management" data-fa="کارشناسی ارشد مدیریت ورزشی">M.Sc. in Sport Management</span></div>
+<div class="info-item"><strong data-en="INTERESTS" data-fa="علاقه‌مندی‌ها">INTERESTS</strong><span data-en="Sports Analytics & Technology" data-fa="تحلیل داده و فناوری ورزشی">Sports Analytics & Technology</span></div>
+<div class="info-item"><strong data-en="LOCATION" data-fa="موقعیت">LOCATION</strong><span data-en="Iran" data-fa="ایران">Iran</span></div>
+</div>
+</div>
+</div>
 </section>
 
 <section id="projects">
-  <div class="container">
-    <div class="section-label">MY WORK</div>
-    <h2 class="section-title">Software Projects</h2>
-    <p class="section-desc">
-      A selection of software applications developed
-      for sports, data analysis and management.
-    </p>
+<div class="container">
+<div class="section-label" data-en="MY WORK" data-fa="فعالیت‌های من">MY WORK</div>
+<h2 class="section-title" data-en="Software Projects" data-fa="پروژه‌های نرم‌افزاری">Software Projects</h2>
+<p class="section-desc" data-en="A selection of software applications developed for sports, data analysis and management."
+data-fa="مجموعه‌ای از نرم‌افزارهای طراحی‌شده در حوزه ورزش، تحلیل داده و مدیریت.">
+A selection of software applications developed for sports, data analysis and management.
+</p>
 
-    <div class="projects">
+<div class="projects">
 
-      <div class="project-card">
-        <div class="project-icon">⚽</div>
-        <h3>Football Sentiment Analyzer</h3>
-        <p>
-          A desktop application designed for analyzing
-          football-related comments, sentiment and
-          audience reactions using natural language
-          processing techniques.
-        </p>
-        <span class="tag">Python</span>
-        <span class="tag">ParsBERT</span>
-        <span class="tag">Data Analysis</span>
-      </div>
+<div class="project-card">
+<div class="project-gallery">
+<img src="images/data-analysis-1.png" alt="Football Sentiment Analyzer" onclick="showImage(this.src)">
+<img src="images/data-analysis-2.png" alt="Analysis dashboard" onclick="showImage(this.src)">
+<img src="images/data-analysis-3.png" alt="Analysis interface" onclick="showImage(this.src)">
+</div>
+<h3>Football Sentiment Analyzer</h3>
+<p data-en="A desktop application for analyzing football-related comments, sentiment and audience reactions using natural language processing."
+data-fa="نرم‌افزار دسکتاپ برای تحلیل دیدگاه‌ها، احساسات و واکنش مخاطبان فوتبال با استفاده از پردازش زبان طبیعی.">
+A desktop application for analyzing football-related comments, sentiment and audience reactions using natural language processing.
+</p>
+<span class="tag">Python</span><span class="tag">ParsBERT</span><span class="tag">Data Analysis</span>
+</div>
 
-      <div class="project-card">
-        <div class="project-icon">🏆</div>
-        <h3>Tournament Management</h3>
-        <p>
-          A software application for organizing,
-          managing and conducting football tournaments
-          and competition structures.
-        </p>
-        <span class="tag">Desktop Application</span>
-        <span class="tag">Python</span>
-      </div>
+<div class="project-card">
+<div class="project-gallery">
+<img src="images/group-tournament-1.png" alt="Group tournament" onclick="showImage(this.src)">
+<img src="images/group-tournament-2.png" alt="Group standings" onclick="showImage(this.src)">
+<img src="images/group-tournament-3.png" alt="Group tournament interface" onclick="showImage(this.src)">
+</div>
+<h3 data-en="Group Stage Tournament Manager" data-fa="مدیریت مسابقات گروهی">Group Stage Tournament Manager</h3>
+<p data-en="A tool for organizing group-stage competitions, managing teams, recording results and calculating standings."
+data-fa="ابزاری برای سازمان‌دهی مسابقات گروهی، مدیریت تیم‌ها، ثبت نتایج و محاسبه جدول رده‌بندی.">
+A tool for organizing group-stage competitions, managing teams, recording results and calculating standings.
+</p>
+<span class="tag">Python</span><span class="tag">Tournament Management</span>
+</div>
 
-      <div class="project-card">
-        <div class="project-icon">📊</div>
-        <h3>Football School Manager</h3>
-        <p>
-          A management application designed to support
-          administrative processes and organization
-          of football schools.
-        </p>
-        <span class="tag">Management</span>
-        <span class="tag">Database</span>
-      </div>
+<div class="project-card">
+<div class="project-gallery">
+<img src="images/knockout-tournament-1.png" alt="Knockout tournament" onclick="showImage(this.src)">
+<img src="images/knockout-tournament-2.png" alt="Knockout bracket" onclick="showImage(this.src)">
+</div>
+<h3 data-en="Knockout Tournament Manager" data-fa="مدیریت مسابقات حذفی">Knockout Tournament Manager</h3>
+<p data-en="A tournament management tool for knockout competitions, match progression and team advancement."
+data-fa="ابزار مدیریت رقابت‌های حذفی، مراحل مسابقات و مسیر صعود تیم‌ها.">
+A tournament management tool for knockout competitions, match progression and team advancement.
+</p>
+<span class="tag">Python</span><span class="tag">Desktop Application</span>
+</div>
 
-      <div class="project-card">
-        <div class="project-icon">🧩</div>
-        <h3>Football Draw Software</h3>
-        <p>
-          A specialized application for managing
-          tournament draws and competition arrangements.
-        </p>
-        <span class="tag">Python</span>
-        <span class="tag">Sports Software</span>
-      </div>
+<div class="project-card">
+<div class="project-gallery">
+<img src="images/repechage-tournament-1.png" alt="Repechage tournament" onclick="showImage(this.src)">
+<img src="images/repechage-tournament-2.png" alt="Repechage interface" onclick="showImage(this.src)">
+</div>
+<h3 data-en="Repechage Tournament Manager" data-fa="مدیریت مسابقات رپرشارژ">Repechage Tournament Manager</h3>
+<p data-en="A specialized tool for organizing repechage competition formats and managing tournament progression."
+data-fa="ابزاری تخصصی برای سازمان‌دهی ساختار رقابت‌های رپرشارژ و مدیریت مراحل مسابقات.">
+A specialized tool for organizing repechage competition formats and managing tournament progression.
+</p>
+<span class="tag">Python</span><span class="tag">Tournament Management</span>
+</div>
 
-    </div>
-  </div>
+<div class="project-card">
+<div class="project-gallery">
+<img src="images/tournament-draw-1.png" alt="Tournament draw" onclick="showImage(this.src)">
+<img src="images/tournament-draw-2.png" alt="Draw interface" onclick="showImage(this.src)">
+</div>
+<h3 data-en="Tournament Draw Software" data-fa="نرم‌افزار قرعه‌کشی مسابقات">Tournament Draw Software</h3>
+<p data-en="An application designed to conduct tournament draws and determine group or match arrangements."
+data-fa="نرم‌افزاری برای اجرای قرعه‌کشی مسابقات و تعیین ترکیب گروه‌ها یا ترتیب رقابت‌ها.">
+An application designed to conduct tournament draws and determine group or match arrangements.
+</p>
+<span class="tag">Python</span><span class="tag">Sports Software</span>
+</div>
+
+<div class="project-card">
+<div class="project-gallery">
+<img src="images/football-academy-1.png" alt="Football academy management" onclick="showImage(this.src)">
+<img src="images/football-academy-2.png" alt="Academy interface" onclick="showImage(this.src)">
+</div>
+<h3 data-en="Football Academy Management System" data-fa="سامانه مدیریت مدارس فوتبال">Football Academy Management System</h3>
+<p data-en="A management application designed to support administrative processes and the organization of football academies."
+data-fa="نرم‌افزاری مدیریتی برای پشتیبانی از فرایندهای اجرایی و سازمان‌دهی مدارس فوتبال.">
+A management application designed to support administrative processes and the organization of football academies.
+</p>
+<span class="tag">Management</span><span class="tag">Database</span>
+</div>
+
+</div>
+</div>
 </section>
 
 <section id="skills">
-  <div class="container">
-    <div class="section-label">EXPERTISE</div>
-    <h2 class="section-title">Areas of Interest</h2>
-    <div class="skills">
-      <span class="skill">Sports Management</span>
-      <span class="skill">Sports Analytics</span>
-      <span class="skill">Python Development</span>
-      <span class="skill">Data Mining</span>
-      <span class="skill">Natural Language Processing</span>
-      <span class="skill">Software Development</span>
-      <span class="skill">Research Methods</span>
-      <span class="skill">Database Applications</span>
-    </div>
-  </div>
+<div class="container">
+<div class="section-label" data-en="EXPERTISE" data-fa="توانمندی‌ها">EXPERTISE</div>
+<h2 class="section-title" data-en="Areas of Interest" data-fa="حوزه‌های تخصصی و علاقه‌مندی">Areas of Interest</h2>
+<div class="skills">
+<span class="skill" data-en="Sport Management" data-fa="مدیریت ورزشی">Sport Management</span>
+<span class="skill" data-en="Sports Analytics" data-fa="تحلیل داده‌های ورزشی">Sports Analytics</span>
+<span class="skill">Python Development</span>
+<span class="skill">Data Mining</span>
+<span class="skill">Natural Language Processing</span>
+<span class="skill">Software Development</span>
+<span class="skill" data-en="Research Methods" data-fa="روش تحقیق">Research Methods</span>
+<span class="skill">Database Applications</span>
+</div>
+</div>
 </section>
 
 <section id="contact">
-  <div class="container">
-    <div class="contact-box">
-      <div class="section-label">GET IN TOUCH</div>
-      <h2 class="section-title">Let's Connect</h2>
-      <p>
-        For academic collaboration, research projects
-        and professional opportunities.
-      </p>
-      <a class="btn primary" href="mailto:YOUR_EMAIL@example.com">
-        Contact Me
-      </a>
-    </div>
-  </div>
+<div class="container">
+<div class="contact-box">
+<div class="section-label" data-en="GET IN TOUCH" data-fa="ارتباط با من">GET IN TOUCH</div>
+<h2 class="section-title" data-en="Let's Connect" data-fa="در ارتباط باشیم">Let's Connect</h2>
+<p data-en="For academic collaboration, research projects and professional opportunities."
+data-fa="برای همکاری‌های دانشگاهی، پروژه‌های پژوهشی و فرصت‌های حرفه‌ای.">
+For academic collaboration, research projects and professional opportunities.
+</p>
+<a class="btn primary" href="https://github.com/mahyarghanbari" target="_blank" rel="noopener" data-en="Visit My GitHub" data-fa="مشاهده گیت‌هاب من">Visit My GitHub</a>
+</div>
+</div>
 </section>
-
 </main>
 
 <footer>
-  © 2026 Mahyar Ghanbari · Personal Portfolio
+© 2026 Mahyar Ghanbari · Personal Portfolio
 </footer>
+
+<div class="image-viewer" id="imageViewer" onclick="closeImage()">
+<button aria-label="Close" onclick="closeImage()">×</button>
+<img id="largeImage" alt="Project screenshot">
+</div>
+
+<script>
+let currentLanguage = "en";
+
+function toggleLanguage(){
+  currentLanguage = currentLanguage === "en" ? "fa" : "en";
+  document.documentElement.lang = currentLanguage;
+  document.documentElement.dir = currentLanguage === "fa" ? "rtl" : "ltr";
+  document.body.dir = currentLanguage === "fa" ? "rtl" : "ltr";
+
+  document.querySelectorAll("[data-en][data-fa]").forEach(element=>{
+    element.textContent = element.dataset[currentLanguage];
+  });
+
+  const button = document.querySelector(".lang-btn");
+  button.textContent = currentLanguage === "en" ? "FA | فارسی" : "EN | English";
+}
+
+function showImage(src){
+  document.getElementById("largeImage").src = src;
+  document.getElementById("imageViewer").style.display = "flex";
+}
+
+function closeImage(){
+  document.getElementById("imageViewer").style.display = "none";
+}
+</script>
 
 </body>
 </html>
