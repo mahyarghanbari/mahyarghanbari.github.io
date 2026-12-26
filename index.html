@@ -11,6 +11,8 @@
 <meta name="author" content="Mahyar Ghanbari">
 <meta name="theme-color" content="#091629">
 
+<link rel="canonical" href="https://mahyarghanbari.github.io/">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -145,7 +147,7 @@ nav a:hover {
 
 .hero-layout {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 250px;
+  grid-template-columns: minmax(0, 1fr) 270px;
   align-items: center;
   gap: 65px;
   padding: 85px 0;
@@ -192,15 +194,15 @@ nav a:hover {
 }
 
 .profile-photo {
-  width: 250px;
-  height: 320px;
+  display: block;
+  width: 270px;
+  height: 340px;
   object-fit: cover;
   object-position: center top;
   border-radius: 18px;
   border: 2px solid var(--gold);
   box-shadow: 0 15px 45px rgba(0,0,0,.35);
   background: var(--card);
-  display: block;
 }
 
 /* BUTTONS */
@@ -465,13 +467,13 @@ body[dir="rtl"] .lightbox-close {
   }
 
   .hero-layout {
-    gap: 35px;
-    grid-template-columns: minmax(0, 1fr) 210px;
+    grid-template-columns: minmax(0, 1fr) 220px;
+    gap: 30px;
   }
 
   .profile-photo {
-    width: 210px;
-    height: 275px;
+    width: 220px;
+    height: 290px;
   }
 
   .projects-grid {
@@ -510,18 +512,15 @@ body[dir="rtl"] .lightbox-close {
     padding: 65px 0;
   }
 
-  .profile-photo {
-    width: 190px;
-    height: 245px;
-    margin: 0 auto;
-  }
-
   .hero-content {
     order: 1;
   }
 
-  .hero-layout img {
+  .profile-photo {
     order: 2;
+    width: 190px;
+    height: 245px;
+    margin: 0 auto;
   }
 
   section:not(.hero) {
@@ -612,10 +611,11 @@ body[dir="rtl"] .lightbox-close {
       </div>
 
       <img
-        src="images/profile.webp"
+        src="https://mahyarghanbari.github.io/images/profile.webp"
         alt="Mahyar Ghanbari"
         class="profile-photo"
         loading="eager"
+        onerror="this.alt='Profile photo could not be loaded'; this.style.border='2px solid #d9b36b';"
       >
 
     </div>
