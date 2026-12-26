@@ -1,0 +1,462 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Mahyar Ghanbari - Sports Management Researcher and Software Developer">
+<title>Mahyar Ghanbari | Portfolio</title>
+
+<style>
+:root {
+  --bg: #0b1220;
+  --surface: #111d30;
+  --surface2: #17243a;
+  --gold: #d6b76a;
+  --text: #f4f5f7;
+  --muted: #aab5c5;
+  --border: rgba(214,183,106,.22);
+}
+
+* { margin:0; padding:0; box-sizing:border-box; }
+
+html { scroll-behavior:smooth; }
+
+body {
+  background:var(--bg);
+  color:var(--text);
+  font-family:Arial, Helvetica, sans-serif;
+  line-height:1.7;
+}
+
+a { text-decoration:none; color:inherit; }
+
+.container {
+  width:min(1100px,90%);
+  margin:auto;
+}
+
+header {
+  position:sticky;
+  top:0;
+  z-index:10;
+  background:rgba(11,18,32,.95);
+  border-bottom:1px solid var(--border);
+  backdrop-filter:blur(12px);
+}
+
+nav {
+  min-height:75px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+}
+
+.logo {
+  font-size:27px;
+  font-weight:bold;
+  color:var(--gold);
+  letter-spacing:2px;
+}
+
+.nav-links {
+  display:flex;
+  gap:25px;
+  flex-wrap:wrap;
+}
+
+.nav-links a {
+  color:var(--muted);
+  font-size:13px;
+  transition:.3s;
+}
+
+.nav-links a:hover { color:var(--gold); }
+
+.hero {
+  min-height:570px;
+  display:flex;
+  align-items:center;
+  padding:90px 0;
+}
+
+.eyebrow {
+  color:var(--gold);
+  font-size:12px;
+  letter-spacing:3px;
+  font-weight:bold;
+}
+
+.hero h1 {
+  font-size:clamp(42px,7vw,76px);
+  line-height:1.15;
+  margin:22px 0;
+}
+
+.hero h1 span { color:var(--gold); }
+
+.hero h2 {
+  font-size:21px;
+  color:#d4dce8;
+  font-weight:400;
+  margin-bottom:18px;
+}
+
+.hero p {
+  max-width:650px;
+  color:var(--muted);
+  margin-bottom:30px;
+}
+
+.btn {
+  display:inline-block;
+  padding:12px 23px;
+  border:1px solid var(--gold);
+  color:var(--gold);
+  border-radius:5px;
+  font-size:13px;
+  transition:.3s;
+}
+
+.btn.primary {
+  background:var(--gold);
+  color:#101827;
+  font-weight:bold;
+}
+
+.btn:hover { transform:translateY(-3px); }
+
+section { padding:85px 0; }
+
+.section-label {
+  color:var(--gold);
+  font-size:12px;
+  letter-spacing:3px;
+  margin-bottom:8px;
+}
+
+.section-title {
+  font-size:32px;
+  margin-bottom:15px;
+}
+
+.section-desc {
+  color:var(--muted);
+  max-width:650px;
+  margin-bottom:35px;
+}
+
+.about-grid {
+  display:grid;
+  grid-template-columns:1.5fr 1fr;
+  gap:35px;
+}
+
+.panel {
+  background:var(--surface);
+  border:1px solid var(--border);
+  border-radius:10px;
+  padding:28px;
+}
+
+.panel p { color:var(--muted); }
+
+.info-item {
+  padding:12px 0;
+  border-bottom:1px solid var(--border);
+}
+
+.info-item:last-child { border:0; }
+
+.info-item strong {
+  display:block;
+  color:var(--gold);
+  font-size:13px;
+}
+
+.info-item span {
+  color:var(--muted);
+  font-size:14px;
+}
+
+.projects {
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:22px;
+}
+
+.project-card {
+  background:var(--surface);
+  border:1px solid var(--border);
+  border-radius:10px;
+  padding:27px;
+  transition:.3s;
+}
+
+.project-card:hover {
+  transform:translateY(-5px);
+  border-color:var(--gold);
+}
+
+.project-icon {
+  width:48px;
+  height:48px;
+  display:grid;
+  place-items:center;
+  background:var(--surface2);
+  border-radius:8px;
+  color:var(--gold);
+  font-size:22px;
+  margin-bottom:20px;
+}
+
+.project-card h3 {
+  font-size:19px;
+  margin-bottom:10px;
+}
+
+.project-card p {
+  color:var(--muted);
+  font-size:14px;
+  margin-bottom:18px;
+}
+
+.tag {
+  display:inline-block;
+  border:1px solid var(--border);
+  color:var(--gold);
+  padding:4px 10px;
+  border-radius:20px;
+  font-size:11px;
+  margin:3px;
+}
+
+.skills {
+  display:flex;
+  flex-wrap:wrap;
+  gap:12px;
+}
+
+.skill {
+  padding:12px 18px;
+  background:var(--surface);
+  border:1px solid var(--border);
+  border-radius:6px;
+  color:#d9e0eb;
+  font-size:14px;
+}
+
+.contact-box {
+  background:linear-gradient(135deg,#15243a,#101827);
+  border:1px solid var(--border);
+  border-radius:12px;
+  padding:40px;
+  text-align:center;
+}
+
+.contact-box p {
+  color:var(--muted);
+  margin:15px 0 25px;
+}
+
+footer {
+  border-top:1px solid var(--border);
+  padding:25px 0;
+  text-align:center;
+  color:var(--muted);
+  font-size:12px;
+}
+
+@media(max-width:700px) {
+  .nav-links { gap:10px; }
+  .nav-links a { font-size:11px; }
+  .about-grid,.projects { grid-template-columns:1fr; }
+  .hero { min-height:480px; }
+  section { padding:60px 0; }
+  .section-title { font-size:27px; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="container">
+    <nav>
+      <a class="logo" href="#">MG.</a>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<div class="container">
+  <section class="hero">
+    <div>
+      <div class="eyebrow">PERSONAL PORTFOLIO · 2026</div>
+      <h1>Mahyar <span>Ghanbari</span></h1>
+      <h2>Sports Management Researcher & Software Developer</h2>
+      <p>
+        Exploring the intersection of sports management,
+        technology, data analytics and software development.
+        Building digital tools and practical solutions for
+        research and sports organizations.
+      </p>
+      <a class="btn primary" href="#projects">Explore My Projects</a>
+      <a class="btn" href="#about">About Me</a>
+    </div>
+  </section>
+</div>
+
+<section id="about">
+  <div class="container">
+    <div class="section-label">ABOUT ME</div>
+    <h2 class="section-title">Professional Profile</h2>
+    <div class="about-grid">
+      <div class="panel">
+        <p>
+          I am a Sports Management researcher with an interest
+          in software development, sports analytics and
+          technology-based solutions.
+        </p>
+        <br>
+        <p>
+          My work focuses on developing practical software
+          applications and applying analytical approaches
+          to challenges in the sports industry.
+        </p>
+      </div>
+      <div class="panel">
+        <div class="info-item">
+          <strong>FIELD</strong>
+          <span>Sports Management</span>
+        </div>
+        <div class="info-item">
+          <strong>EDUCATION</strong>
+          <span>M.Sc. in Sport Management</span>
+        </div>
+        <div class="info-item">
+          <strong>INTERESTS</strong>
+          <span>Sports Analytics & Technology</span>
+        </div>
+        <div class="info-item">
+          <strong>LOCATION</strong>
+          <span>Iran</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="container">
+    <div class="section-label">MY WORK</div>
+    <h2 class="section-title">Software Projects</h2>
+    <p class="section-desc">
+      A selection of software applications developed
+      for sports, data analysis and management.
+    </p>
+
+    <div class="projects">
+
+      <div class="project-card">
+        <div class="project-icon">⚽</div>
+        <h3>Football Sentiment Analyzer</h3>
+        <p>
+          A desktop application designed for analyzing
+          football-related comments, sentiment and
+          audience reactions using natural language
+          processing techniques.
+        </p>
+        <span class="tag">Python</span>
+        <span class="tag">ParsBERT</span>
+        <span class="tag">Data Analysis</span>
+      </div>
+
+      <div class="project-card">
+        <div class="project-icon">🏆</div>
+        <h3>Tournament Management</h3>
+        <p>
+          A software application for organizing,
+          managing and conducting football tournaments
+          and competition structures.
+        </p>
+        <span class="tag">Desktop Application</span>
+        <span class="tag">Python</span>
+      </div>
+
+      <div class="project-card">
+        <div class="project-icon">📊</div>
+        <h3>Football School Manager</h3>
+        <p>
+          A management application designed to support
+          administrative processes and organization
+          of football schools.
+        </p>
+        <span class="tag">Management</span>
+        <span class="tag">Database</span>
+      </div>
+
+      <div class="project-card">
+        <div class="project-icon">🧩</div>
+        <h3>Football Draw Software</h3>
+        <p>
+          A specialized application for managing
+          tournament draws and competition arrangements.
+        </p>
+        <span class="tag">Python</span>
+        <span class="tag">Sports Software</span>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="container">
+    <div class="section-label">EXPERTISE</div>
+    <h2 class="section-title">Areas of Interest</h2>
+    <div class="skills">
+      <span class="skill">Sports Management</span>
+      <span class="skill">Sports Analytics</span>
+      <span class="skill">Python Development</span>
+      <span class="skill">Data Mining</span>
+      <span class="skill">Natural Language Processing</span>
+      <span class="skill">Software Development</span>
+      <span class="skill">Research Methods</span>
+      <span class="skill">Database Applications</span>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="container">
+    <div class="contact-box">
+      <div class="section-label">GET IN TOUCH</div>
+      <h2 class="section-title">Let's Connect</h2>
+      <p>
+        For academic collaboration, research projects
+        and professional opportunities.
+      </p>
+      <a class="btn primary" href="mailto:YOUR_EMAIL@example.com">
+        Contact Me
+      </a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  © 2026 Mahyar Ghanbari · Personal Portfolio
+</footer>
+
+</body>
+</html>
