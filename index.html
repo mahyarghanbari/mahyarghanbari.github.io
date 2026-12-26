@@ -5,14 +5,48 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>مهیار قنبری | پورتفولیو</title>
+<title>مهیار قنبری | پژوهشگر مدیریت ورزشی و توسعه‌دهنده نرم‌افزار</title>
 
-<meta name="description" content="وب‌سایت شخصی مهیار قنبری، پژوهشگر مدیریت ورزشی و توسعه‌دهنده نرم‌افزار">
+<meta name="description" content="وب‌سایت رسمی مهیار قنبری، دانش‌آموخته کارشناسی ارشد مدیریت ورزشی دانشگاه تربیت مدرس، پژوهشگر مدیریت ورزشی و توسعه‌دهنده نرم‌افزارهای ورزشی.">
+
+<meta name="author" content="مهیار قنبری">
+<meta name="robots" content="index, follow">
+<meta name="keywords" content="مهیار قنبری, مدیریت ورزشی, دانشگاه تربیت مدرس, پژوهشگر ورزشی, تحلیل داده ورزشی, توسعه نرم‌افزار">
+
+<meta property="og:title" content="مهیار قنبری | وب‌سایت شخصی">
+<meta property="og:description" content="پژوهشگر مدیریت ورزشی و توسعه‌دهنده نرم‌افزار">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mahyarghanbari.github.io/">
+
+<link rel="canonical" href="https://mahyarghanbari.github.io/">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<!-- اطلاعات ساختاریافته برای شناسایی بهتر شخص در موتورهای جست‌وجو -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "مهیار قنبری",
+  "alternateName": "Mahyar Ghanbari",
+  "url": "https://mahyarghanbari.github.io/",
+  "email": "mahyarrghanbari@gmail.com",
+  "jobTitle": "پژوهشگر مدیریت ورزشی و توسعه‌دهنده نرم‌افزار",
+  "alumniOf": {
+    "@type": "CollegeOrUniversity",
+    "name": "دانشگاه تربیت مدرس",
+    "alternateName": "Tarbiat Modares University"
+  },
+  "knowsAbout": [
+    "مدیریت ورزشی",
+    "تحلیل داده‌های ورزشی",
+    "توسعه نرم‌افزار",
+    "پردازش زبان طبیعی"
+  ]
+}
+</script>
 
 <style>
 :root {
@@ -32,16 +66,13 @@
     padding: 0;
 }
 
-html {
-    scroll-behavior: smooth;
-}
+html { scroll-behavior: smooth; }
 
 body {
     background: var(--bg);
     color: var(--white);
     font-family: "Vazirmatn", sans-serif;
     line-height: 1.9;
-    transition: 0.2s;
 }
 
 body[dir="ltr"] {
@@ -58,13 +89,11 @@ a {
     margin: auto;
 }
 
-/* Header */
-
 header {
     position: sticky;
     top: 0;
     z-index: 100;
-    background: rgba(8,20,38,0.94);
+    background: rgba(8,20,38,0.96);
     backdrop-filter: blur(12px);
     border-bottom: 1px solid var(--border);
 }
@@ -86,19 +115,16 @@ header {
 .nav-links {
     display: flex;
     align-items: center;
-    gap: 23px;
+    gap: 20px;
     flex-wrap: wrap;
 }
 
 .nav-links a {
     font-size: 13px;
     color: var(--muted);
-    transition: 0.2s;
 }
 
-.nav-links a:hover {
-    color: var(--gold);
-}
+.nav-links a:hover { color: var(--gold); }
 
 .lang-btn {
     border: 1px solid var(--gold);
@@ -111,18 +137,14 @@ header {
     font-weight: 700;
 }
 
-/* Hero */
-
 .hero {
-    padding: 105px 0 90px;
+    padding: 100px 0 85px;
     background:
         radial-gradient(circle at 80% 20%, rgba(214,173,96,0.12), transparent 32%),
         linear-gradient(135deg, #081426, #102540);
 }
 
-.hero-content {
-    max-width: 760px;
-}
+.hero-content { max-width: 780px; }
 
 .eyebrow {
     color: var(--gold);
@@ -134,17 +156,22 @@ header {
 .hero h1 {
     font-size: clamp(35px, 6vw, 58px);
     line-height: 1.5;
-    margin-bottom: 15px;
+    margin-bottom: 12px;
 }
 
-.hero h1 span {
-    color: var(--gold);
+.hero h1 span { color: var(--gold); }
+
+.degree {
+    color: var(--gold-light);
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 18px;
 }
 
 .hero p {
     color: var(--muted);
-    font-size: 17px;
-    max-width: 680px;
+    font-size: 16px;
+    max-width: 700px;
     margin-bottom: 28px;
 }
 
@@ -182,20 +209,14 @@ header {
     background: rgba(214,173,96,0.1);
 }
 
-/* General sections */
-
-section {
-    padding: 75px 0;
-}
+section { padding: 75px 0; }
 
 .section-title {
     font-size: 29px;
-    margin-bottom: 10px;
+    margin-bottom: 12px;
 }
 
-.section-title span {
-    color: var(--gold);
-}
+.section-title span { color: var(--gold); }
 
 .section-intro {
     color: var(--muted);
@@ -215,11 +236,31 @@ section {
     font-size: 15px;
 }
 
-/* Projects */
-
-.projects-section {
-    background: #0a192c;
+.education {
+    margin-top: 22px;
+    padding: 20px;
+    background: rgba(214,173,96,0.07);
+    border-right: 3px solid var(--gold);
+    border-radius: 9px;
 }
+
+body[dir="ltr"] .education {
+    border-right: 0;
+    border-left: 3px solid var(--gold);
+}
+
+.education strong {
+    display: block;
+    color: var(--gold-light);
+    margin-bottom: 5px;
+}
+
+.education p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.projects-section { background: #0a192c; }
 
 .projects-grid {
     display: grid;
@@ -240,9 +281,7 @@ section {
     border-color: rgba(214,173,96,0.55);
 }
 
-.project-content {
-    padding: 22px;
-}
+.project-content { padding: 22px; }
 
 .project-number {
     color: var(--gold);
@@ -252,7 +291,7 @@ section {
 }
 
 .project-card h3 {
-    font-size: 19px;
+    font-size: 18px;
     margin-bottom: 9px;
 }
 
@@ -278,12 +317,9 @@ section {
     border-radius: 8px;
     border: 1px solid var(--border);
     cursor: zoom-in;
-    transition: 0.2s;
 }
 
-.gallery img:hover {
-    opacity: 0.85;
-}
+.gallery img:hover { opacity: 0.85; }
 
 .project-tag {
     display: inline-block;
@@ -294,8 +330,6 @@ section {
     background: rgba(214,173,96,0.1);
     font-size: 11px;
 }
-
-/* Skills */
 
 .skills-grid {
     display: grid;
@@ -309,11 +343,8 @@ section {
     padding: 20px;
     border-radius: 10px;
     text-align: center;
-    color: var(--white);
     font-weight: 600;
 }
-
-/* Research */
 
 .research-box {
     background: var(--bg2);
@@ -333,8 +364,6 @@ body[dir="ltr"] .research-box {
     font-size: 14px;
 }
 
-/* Contact */
-
 .contact-box {
     text-align: center;
     background: linear-gradient(135deg, #102540, #142b46);
@@ -348,7 +377,16 @@ body[dir="ltr"] .research-box {
     margin: 12px 0 22px;
 }
 
-/* Footer */
+.email-link {
+    display: inline-block;
+    color: var(--gold-light);
+    direction: ltr;
+    unicode-bidi: isolate;
+    font-family: "Inter", sans-serif;
+    font-size: 16px;
+    margin: 0 0 22px;
+    border-bottom: 1px dashed var(--gold);
+}
 
 footer {
     padding: 25px 0;
@@ -357,8 +395,6 @@ footer {
     color: var(--muted);
     font-size: 12px;
 }
-
-/* Image viewer */
 
 .image-viewer {
     display: none;
@@ -371,9 +407,7 @@ footer {
     padding: 25px;
 }
 
-.image-viewer.active {
-    display: flex;
-}
+.image-viewer.active { display: flex; }
 
 .image-viewer img {
     max-width: 95%;
@@ -393,8 +427,6 @@ footer {
     border: none;
 }
 
-/* Responsive */
-
 @media (max-width: 800px) {
     .navbar {
         padding: 13px 0;
@@ -402,35 +434,21 @@ footer {
         flex-direction: column;
     }
 
-    .nav-links {
-        gap: 13px;
-    }
+    .nav-links { gap: 13px; }
 
-    .projects-grid {
-        grid-template-columns: 1fr;
-    }
+    .projects-grid { grid-template-columns: 1fr; }
 
-    .skills-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
+    .skills-grid { grid-template-columns: repeat(2, 1fr); }
 
-    .hero {
-        padding: 70px 0;
-    }
+    .hero { padding: 70px 0; }
 }
 
 @media (max-width: 480px) {
-    .gallery img {
-        height: 115px;
-    }
+    .gallery img { height: 115px; }
 
-    .skills-grid {
-        grid-template-columns: 1fr;
-    }
+    .skills-grid { grid-template-columns: 1fr; }
 
-    .section-title {
-        font-size: 24px;
-    }
+    .section-title { font-size: 24px; }
 }
 </style>
 </head>
@@ -438,349 +456,293 @@ footer {
 <body dir="rtl">
 
 <header>
-    <div class="container navbar">
+<div class="container navbar">
 
-        <a href="#home" class="logo" data-fa="مهیار قنبری" data-en="Mahyar Ghanbari">
-            مهیار قنبری
-        </a>
+<a href="#home" class="logo">مهیار قنبری</a>
 
-        <nav class="nav-links">
-            <a href="#home" data-fa="خانه" data-en="Home">خانه</a>
-            <a href="#about" data-fa="درباره من" data-en="About">درباره من</a>
-            <a href="#projects" data-fa="نرم‌افزارها" data-en="Projects">نرم‌افزارها</a>
-            <a href="#research" data-fa="پژوهش‌ها" data-en="Research">پژوهش‌ها</a>
-            <a href="#skills" data-fa="مهارت‌ها" data-en="Skills">مهارت‌ها</a>
-            <a href="#contact" data-fa="ارتباط" data-en="Contact">ارتباط</a>
-        </nav>
+<nav class="nav-links">
+<a href="#home" data-fa="خانه" data-en="Home">خانه</a>
+<a href="#about" data-fa="درباره من" data-en="About">درباره من</a>
+<a href="#projects" data-fa="نرم‌افزارها" data-en="Projects">نرم‌افزارها</a>
+<a href="#research" data-fa="پژوهش‌ها" data-en="Research">پژوهش‌ها</a>
+<a href="#skills" data-fa="مهارت‌ها" data-en="Skills">مهارت‌ها</a>
+<a href="#contact" data-fa="ارتباط" data-en="Contact">ارتباط</a>
+</nav>
 
-        <button class="lang-btn" id="languageButton" onclick="toggleLanguage()">
-            English
-        </button>
+<button class="lang-btn" id="languageButton" onclick="toggleLanguage()">English</button>
 
-    </div>
+</div>
 </header>
 
 <main>
 
-<!-- Hero -->
-
 <section class="hero" id="home">
-    <div class="container">
-        <div class="hero-content">
+<div class="container">
+<div class="hero-content">
 
-            <div class="eyebrow"
-                 data-fa="پژوهشگر مدیریت ورزشی | توسعه‌دهنده نرم‌افزار"
-                 data-en="Sports Management Researcher | Software Developer">
-                پژوهشگر مدیریت ورزشی | توسعه‌دهنده نرم‌افزار
-            </div>
+<div class="eyebrow"
+data-fa="پژوهشگر مدیریت ورزشی | توسعه‌دهنده نرم‌افزار"
+data-en="Sport Management Researcher | Software Developer">
+پژوهشگر مدیریت ورزشی | توسعه‌دهنده نرم‌افزار
+</div>
 
-            <h1>
-                <span data-fa="مهیار قنبری" data-en="Mahyar Ghanbari">مهیار قنبری</span>
-            </h1>
+<h1><span>مهیار قنبری</span></h1>
 
-            <p
-                data-fa="پژوهشگر مدیریت ورزشی و توسعه‌دهنده نرم‌افزارهای تخصصی در حوزه ورزش، با علاقه‌مندی به تحلیل داده، فناوری و کاربرد روش‌های نوین در مدیریت ورزش."
-                data-en="Sports management researcher and software developer focused on sports technology, data analysis, and innovative applications in sports management.">
-                پژوهشگر مدیریت ورزشی و توسعه‌دهنده نرم‌افزارهای تخصصی در حوزه ورزش، با علاقه‌مندی به تحلیل داده، فناوری و کاربرد روش‌های نوین در مدیریت ورزش.
-            </p>
+<div class="degree"
+data-fa="کارشناسی ارشد مدیریت ورزشی | دانشگاه تربیت مدرس"
+data-en="M.Sc. in Sport Management | Tarbiat Modares University">
+کارشناسی ارشد مدیریت ورزشی | دانشگاه تربیت مدرس
+</div>
 
-            <div class="hero-buttons">
-                <a href="#projects" class="btn btn-primary"
-                   data-fa="مشاهده نرم‌افزارها"
-                   data-en="Explore Projects">
-                    مشاهده نرم‌افزارها
-                </a>
+<p
+data-fa="پژوهشگر مدیریت ورزشی و توسعه‌دهنده نرم‌افزارهای تخصصی در حوزه ورزش، با علاقه‌مندی به تحلیل داده، فناوری و کاربرد روش‌های نوین در مدیریت ورزش."
+data-en="Sport management researcher and software developer focused on sports technology, data analysis, and innovative applications in sports management.">
+پژوهشگر مدیریت ورزشی و توسعه‌دهنده نرم‌افزارهای تخصصی در حوزه ورزش، با علاقه‌مندی به تحلیل داده، فناوری و کاربرد روش‌های نوین در مدیریت ورزش.
+</p>
 
-                <a href="#about" class="btn btn-outline"
-                   data-fa="درباره من"
-                   data-en="About Me">
-                    درباره من
-                </a>
-            </div>
+<div class="hero-buttons">
+<a href="#projects" class="btn btn-primary"
+data-fa="مشاهده نرم‌افزارها" data-en="Explore Projects">مشاهده نرم‌افزارها</a>
+<a href="#about" class="btn btn-outline"
+data-fa="درباره من" data-en="About Me">درباره من</a>
+</div>
 
-        </div>
-    </div>
+</div>
+</div>
 </section>
-
-<!-- About -->
 
 <section id="about">
-    <div class="container">
+<div class="container">
 
-        <h2 class="section-title">
-            <span data-fa="درباره" data-en="About">درباره</span>
-            <span data-fa="من" data-en="Me">من</span>
-        </h2>
+<h2 class="section-title">
+<span data-fa="درباره من" data-en="About Me">درباره من</span>
+</h2>
 
-        <div class="about-box">
-            <p
-                data-fa="دارای مدرک کارشناسی ارشد مدیریت ورزشی از دانشگاه تربیت مدرس. فعالیت‌های من در زمینه پژوهش‌های مدیریت ورزش، تحلیل داده‌های ورزشی و طراحی و توسعه نرم‌افزارهای کاربردی متمرکز است. هدف من استفاده از فناوری و رویکردهای داده‌محور برای حل مسائل و بهبود فرایندهای حوزه ورزش است."
-                data-en="I hold an M.Sc. in Sport Management from Tarbiat Modares University. My work focuses on sports management research, sports data analysis, and the design and development of practical software applications. My goal is to use technology and data-driven approaches to address challenges and improve processes in sport.">
-                دارای مدرک کارشناسی ارشد مدیریت ورزشی از دانشگاه تربیت مدرس. فعالیت‌های من در زمینه پژوهش‌های مدیریت ورزش، تحلیل داده‌های ورزشی و طراحی و توسعه نرم‌افزارهای کاربردی متمرکز است. هدف من استفاده از فناوری و رویکردهای داده‌محور برای حل مسائل و بهبود فرایندهای حوزه ورزش است.
-            </p>
-        </div>
+<div class="about-box">
+<p
+data-fa="من مهیار قنبری، دانش‌آموخته کارشناسی ارشد مدیریت ورزشی از دانشگاه تربیت مدرس هستم. فعالیت‌های من در زمینه پژوهش‌های مدیریت ورزش، تحلیل داده‌های ورزشی و طراحی و توسعه نرم‌افزارهای کاربردی متمرکز است. هدف من استفاده از فناوری و رویکردهای داده‌محور برای حل مسائل و بهبود فرایندهای حوزه ورزش است."
+data-en="I am Mahyar Ghanbari, an M.Sc. graduate in Sport Management from Tarbiat Modares University. My work focuses on sports management research, sports data analysis, and the design and development of practical software applications. My goal is to use technology and data-driven approaches to address challenges and improve processes in sport.">
+من مهیار قنبری، دانش‌آموخته کارشناسی ارشد مدیریت ورزشی از دانشگاه تربیت مدرس هستم. فعالیت‌های من در زمینه پژوهش‌های مدیریت ورزش، تحلیل داده‌های ورزشی و طراحی و توسعه نرم‌افزارهای کاربردی متمرکز است. هدف من استفاده از فناوری و رویکردهای داده‌محور برای حل مسائل و بهبود فرایندهای حوزه ورزش است.
+</p>
 
-    </div>
+<div class="education">
+<strong data-fa="تحصیلات دانشگاهی" data-en="Education">تحصیلات دانشگاهی</strong>
+<p data-fa="کارشناسی ارشد مدیریت ورزشی — دانشگاه تربیت مدرس"
+data-en="M.Sc. in Sport Management — Tarbiat Modares University">
+کارشناسی ارشد مدیریت ورزشی — دانشگاه تربیت مدرس
+</p>
+</div>
+
+</div>
+</div>
 </section>
-
-<!-- Projects -->
 
 <section class="projects-section" id="projects">
-    <div class="container">
+<div class="container">
 
-        <h2 class="section-title">
-            <span data-fa="پروژه‌های" data-en="Software">پروژه‌های</span>
-            <span data-fa="نرم‌افزاری" data-en="Projects">نرم‌افزاری</span>
-        </h2>
+<h2 class="section-title">
+<span data-fa="پروژه‌های نرم‌افزاری" data-en="Software Projects">پروژه‌های نرم‌افزاری</span>
+</h2>
 
-        <p class="section-intro"
-           data-fa="نمونه‌ای از نرم‌افزارهای طراحی‌شده در حوزه تحلیل داده و مدیریت مسابقات و فعالیت‌های ورزشی."
-           data-en="A selection of software applications developed for data analysis, tournament management, and sports administration.">
-            نمونه‌ای از نرم‌افزارهای طراحی‌شده در حوزه تحلیل داده و مدیریت مسابقات و فعالیت‌های ورزشی.
-        </p>
+<p class="section-intro"
+data-fa="نمونه‌ای از نرم‌افزارهای طراحی‌شده در حوزه تحلیل داده و مدیریت مسابقات و فعالیت‌های ورزشی."
+data-en="A selection of software applications developed for data analysis, tournament management, and sports administration.">
+نمونه‌ای از نرم‌افزارهای طراحی‌شده در حوزه تحلیل داده و مدیریت مسابقات و فعالیت‌های ورزشی.
+</p>
 
-        <div class="projects-grid">
+<div class="projects-grid">
 
-            <!-- Project 1 -->
+<article class="project-card">
+<div class="project-content">
+<div class="project-number">01</div>
+<h3 data-fa="نرم‌افزار تحلیل احساسات هواداران فوتبال" data-en="Football Sentiment Analyzer">نرم‌افزار تحلیل احساسات هواداران فوتبال</h3>
+<p data-fa="ابزاری برای پردازش و تحلیل متن و شناسایی احساسات و دیدگاه‌های مرتبط با فوتبال با استفاده از روش‌های پردازش زبان طبیعی."
+data-en="A tool for analyzing football-related opinions and sentiments using natural language processing methods.">ابزاری برای پردازش و تحلیل متن و شناسایی احساسات و دیدگاه‌های مرتبط با فوتبال با استفاده از روش‌های پردازش زبان طبیعی.</p>
+<span class="project-tag" data-fa="تحلیل داده" data-en="Data Analysis">تحلیل داده</span>
+</div>
+<div class="gallery">
+<img src="images/data-analysis-1.png" alt="تصویر نرم‌افزار تحلیل احساسات هواداران فوتبال" onclick="openImage(this)">
+<img src="images/data-analysis-2.png" alt="نمای تحلیل داده‌های فوتبال" onclick="openImage(this)">
+</div>
+</article>
 
-            <article class="project-card">
-                <div class="project-content">
-                    <div class="project-number">01</div>
-                    <h3 data-fa="نرم‌افزار تحلیل احساسات هواداران فوتبال"
-                        data-en="Football Sentiment Analyzer">
-                        نرم‌افزار تحلیل احساسات هواداران فوتبال
-                    </h3>
-                    <p data-fa="ابزاری برای پردازش و تحلیل متن و شناسایی احساسات و دیدگاه‌های مرتبط با فوتبال با استفاده از روش‌های پردازش زبان طبیعی."
-                       data-en="A tool for text processing and the analysis of football-related opinions and sentiments using natural language processing methods.">
-                        ابزاری برای پردازش و تحلیل متن و شناسایی احساسات و دیدگاه‌های مرتبط با فوتبال با استفاده از روش‌های پردازش زبان طبیعی.
-                    </p>
-                    <span class="project-tag" data-fa="تحلیل داده" data-en="Data Analysis">تحلیل داده</span>
-                </div>
-                <div class="gallery">
-                    <img src="images/data-analysis-1.png" alt="تصویر نرم‌افزار تحلیل احساسات" onclick="openImage(this)">
-                    <img src="images/data-analysis-2.png" alt="نمایی از تحلیل داده" onclick="openImage(this)">
-                </div>
-            </article>
+<article class="project-card">
+<div class="project-content">
+<div class="project-number">02</div>
+<h3 data-fa="مدیریت مسابقات گروهی" data-en="Group Stage Tournament Manager">مدیریت مسابقات گروهی</h3>
+<p data-fa="نرم‌افزاری برای سازمان‌دهی مسابقات گروهی، ثبت نتایج، محاسبه امتیازات و نمایش جدول رده‌بندی تیم‌ها."
+data-en="Software for organizing group-stage competitions, recording results, calculating points, and displaying team standings.">نرم‌افزاری برای سازمان‌دهی مسابقات گروهی، ثبت نتایج، محاسبه امتیازات و نمایش جدول رده‌بندی تیم‌ها.</p>
+<span class="project-tag" data-fa="مدیریت مسابقات" data-en="Tournament Management">مدیریت مسابقات</span>
+</div>
+<div class="gallery">
+<img src="images/group-tournament-1.png" alt="مدیریت مسابقات گروهی" onclick="openImage(this)">
+<img src="images/group-tournament-2.png" alt="جدول مسابقات گروهی" onclick="openImage(this)">
+</div>
+</article>
 
-            <!-- Project 2 -->
+<article class="project-card">
+<div class="project-content">
+<div class="project-number">03</div>
+<h3 data-fa="مدیریت مسابقات حذفی" data-en="Knockout Tournament Manager">مدیریت مسابقات حذفی</h3>
+<p data-fa="ابزاری برای طراحی و مدیریت جدول مسابقات حذفی، ثبت نتایج و مشخص شدن مسیر صعود تیم‌ها."
+data-en="A tool for creating and managing knockout brackets, recording results, and tracking team progression.">ابزاری برای طراحی و مدیریت جدول مسابقات حذفی، ثبت نتایج و مشخص شدن مسیر صعود تیم‌ها.</p>
+<span class="project-tag" data-fa="مدیریت مسابقات" data-en="Tournament Management">مدیریت مسابقات</span>
+</div>
+<div class="gallery">
+<img src="images/knockout-tournament-1.png" alt="مدیریت مسابقات حذفی" onclick="openImage(this)">
+<img src="images/knockout-tournament-2.png" alt="جدول مسابقات حذفی" onclick="openImage(this)">
+</div>
+</article>
 
-            <article class="project-card">
-                <div class="project-content">
-                    <div class="project-number">02</div>
-                    <h3 data-fa="مدیریت مسابقات گروهی"
-                        data-en="Group Stage Tournament Manager">
-                        مدیریت مسابقات گروهی
-                    </h3>
-                    <p data-fa="نرم‌افزاری برای سازمان‌دهی مسابقات گروهی، ثبت نتایج، محاسبه امتیازات و نمایش جدول رده‌بندی تیم‌ها."
-                       data-en="Software for organizing group-stage competitions, recording results, calculating points, and displaying team standings.">
-                        نرم‌افزاری برای سازمان‌دهی مسابقات گروهی، ثبت نتایج، محاسبه امتیازات و نمایش جدول رده‌بندی تیم‌ها.
-                    </p>
-                    <span class="project-tag" data-fa="مدیریت مسابقات" data-en="Tournament Management">مدیریت مسابقات</span>
-                </div>
-                <div class="gallery">
-                    <img src="images/group-tournament-1.png" alt="مدیریت مسابقات گروهی" onclick="openImage(this)">
-                    <img src="images/group-tournament-2.png" alt="جدول مسابقات گروهی" onclick="openImage(this)">
-                </div>
-            </article>
+<article class="project-card">
+<div class="project-content">
+<div class="project-number">04</div>
+<h3 data-fa="مدیریت مسابقات بازنده‌ها" data-en="Repechage Tournament Manager">مدیریت مسابقات بازنده‌ها</h3>
+<p data-fa="نرم‌افزاری برای طراحی و مدیریت ساختار بازنده‌ها و ادامه رقابت تیم‌ها در قالب جدول بازگشتی."
+data-en="Software for designing and managing repechage formats and secondary tournament brackets.">نرم‌افزاری برای طراحی و مدیریت ساختار بازنده‌ها و ادامه رقابت تیم‌ها در قالب جدول بازگشتی.</p>
+<span class="project-tag" data-fa="مدیریت مسابقات" data-en="Tournament Management">مدیریت مسابقات</span>
+</div>
+<div class="gallery">
+<img src="images/repechage-tournament-1.png" alt="مدیریت مسابقات بازنده‌ها" onclick="openImage(this)">
+<img src="images/repechage-tournament-2.png" alt="جدول بازنده‌ها" onclick="openImage(this)">
+</div>
+</article>
 
-            <!-- Project 3 -->
+<article class="project-card">
+<div class="project-content">
+<div class="project-number">05</div>
+<h3 data-fa="نرم‌افزار قرعه‌کشی مسابقات" data-en="Tournament Draw Software">نرم‌افزار قرعه‌کشی مسابقات</h3>
+<p data-fa="ابزاری برای انجام قرعه‌کشی و تعیین جایگاه تیم‌ها در ساختار مسابقات با هدف ساده‌سازی فرایند برگزاری رقابت‌ها."
+data-en="A tool for conducting draws and assigning team positions within tournament structures.">ابزاری برای انجام قرعه‌کشی و تعیین جایگاه تیم‌ها در ساختار مسابقات با هدف ساده‌سازی فرایند برگزاری رقابت‌ها.</p>
+<span class="project-tag" data-fa="قرعه‌کشی ورزشی" data-en="Sports Draw">قرعه‌کشی ورزشی</span>
+</div>
+<div class="gallery">
+<img src="images/tournament-draw-1.png" alt="نرم‌افزار قرعه‌کشی مسابقات" onclick="openImage(this)">
+<img src="images/tournament-draw-2.png" alt="نمای قرعه‌کشی مسابقات" onclick="openImage(this)">
+</div>
+</article>
 
-            <article class="project-card">
-                <div class="project-content">
-                    <div class="project-number">03</div>
-                    <h3 data-fa="مدیریت مسابقات حذفی"
-                        data-en="Knockout Tournament Manager">
-                        مدیریت مسابقات حذفی
-                    </h3>
-                    <p data-fa="ابزاری برای طراحی و مدیریت جدول مسابقات حذفی، ثبت نتایج و مشخص شدن مسیر صعود تیم‌ها."
-                       data-en="A tool for creating and managing knockout brackets, recording results, and tracking team progression.">
-                        ابزاری برای طراحی و مدیریت جدول مسابقات حذفی، ثبت نتایج و مشخص شدن مسیر صعود تیم‌ها.
-                    </p>
-                    <span class="project-tag" data-fa="مدیریت مسابقات" data-en="Tournament Management">مدیریت مسابقات</span>
-                </div>
-                <div class="gallery">
-                    <img src="images/knockout-tournament-1.png" alt="مدیریت مسابقات حذفی" onclick="openImage(this)">
-                    <img src="images/knockout-tournament-2.png" alt="جدول حذفی" onclick="openImage(this)">
-                </div>
-            </article>
+<article class="project-card">
+<div class="project-content">
+<div class="project-number">06</div>
+<h3 data-fa="سامانه مدیریت آکادمی فوتبال" data-en="Football Academy Management System">سامانه مدیریت آکادمی فوتبال</h3>
+<p data-fa="نرم‌افزاری برای سامان‌دهی اطلاعات و فرایندهای مدیریتی آکادمی فوتبال و مدارس فوتبال."
+data-en="Software designed to organize information and administrative processes for football academies and football schools.">نرم‌افزاری برای سامان‌دهی اطلاعات و فرایندهای مدیریتی آکادمی فوتبال و مدارس فوتبال.</p>
+<span class="project-tag" data-fa="مدیریت ورزشی" data-en="Sports Management">مدیریت ورزشی</span>
+</div>
+<div class="gallery">
+<img src="images/football-academy-1.png" alt="سامانه مدیریت آکادمی فوتبال" onclick="openImage(this)">
+<img src="images/football-academy-2.png" alt="نمای نرم‌افزار آکادمی فوتبال" onclick="openImage(this)">
+</div>
+</article>
 
-            <!-- Project 4 -->
-
-            <article class="project-card">
-                <div class="project-content">
-                    <div class="project-number">04</div>
-                    <h3 data-fa="مدیریت مسابقات بازنده‌ها"
-                        data-en="Repechage Tournament Manager">
-                        مدیریت مسابقات بازنده‌ها
-                    </h3>
-                    <p data-fa="نرم‌افزاری برای طراحی و مدیریت ساختار بازنده‌ها و ادامه رقابت تیم‌ها در قالب جدول بازگشتی."
-                       data-en="Software for designing and managing repechage formats and allowing teams to continue competing through a secondary bracket.">
-                        نرم‌افزاری برای طراحی و مدیریت ساختار بازنده‌ها و ادامه رقابت تیم‌ها در قالب جدول بازگشتی.
-                    </p>
-                    <span class="project-tag" data-fa="مدیریت مسابقات" data-en="Tournament Management">مدیریت مسابقات</span>
-                </div>
-                <div class="gallery">
-                    <img src="images/repechage-tournament-1.png" alt="مدیریت مسابقات بازنده‌ها" onclick="openImage(this)">
-                    <img src="images/repechage-tournament-2.png" alt="جدول بازنده‌ها" onclick="openImage(this)">
-                </div>
-            </article>
-
-            <!-- Project 5 -->
-
-            <article class="project-card">
-                <div class="project-content">
-                    <div class="project-number">05</div>
-                    <h3 data-fa="نرم‌افزار قرعه‌کشی مسابقات"
-                        data-en="Tournament Draw Software">
-                        نرم‌افزار قرعه‌کشی مسابقات
-                    </h3>
-                    <p data-fa="ابزاری برای انجام قرعه‌کشی و تعیین جایگاه تیم‌ها در ساختار مسابقات با هدف ساده‌سازی فرایند برگزاری رقابت‌ها."
-                       data-en="A tool for conducting draws and assigning team positions within tournament structures, simplifying competition organization.">
-                        ابزاری برای انجام قرعه‌کشی و تعیین جایگاه تیم‌ها در ساختار مسابقات با هدف ساده‌سازی فرایند برگزاری رقابت‌ها.
-                    </p>
-                    <span class="project-tag" data-fa="قرعه‌کشی ورزشی" data-en="Sports Draw">قرعه‌کشی ورزشی</span>
-                </div>
-                <div class="gallery">
-                    <img src="images/tournament-draw-1.png" alt="نرم‌افزار قرعه‌کشی" onclick="openImage(this)">
-                    <img src="images/tournament-draw-2.png" alt="نمای قرعه‌کشی مسابقات" onclick="openImage(this)">
-                </div>
-            </article>
-
-            <!-- Project 6 -->
-
-            <article class="project-card">
-                <div class="project-content">
-                    <div class="project-number">06</div>
-                    <h3 data-fa="سامانه مدیریت آکادمی فوتبال"
-                        data-en="Football Academy Management System">
-                        سامانه مدیریت آکادمی فوتبال
-                    </h3>
-                    <p data-fa="نرم‌افزاری برای سامان‌دهی اطلاعات و فرایندهای مدیریتی آکادمی فوتبال و مدارس فوتبال."
-                       data-en="Software designed to organize information and administrative processes for football academies and football schools.">
-                        نرم‌افزاری برای سامان‌دهی اطلاعات و فرایندهای مدیریتی آکادمی فوتبال و مدارس فوتبال.
-                    </p>
-                    <span class="project-tag" data-fa="مدیریت ورزشی" data-en="Sports Management">مدیریت ورزشی</span>
-                </div>
-                <div class="gallery">
-                    <img src="images/football-academy-1.png" alt="سامانه مدیریت آکادمی فوتبال" onclick="openImage(this)">
-                    <img src="images/football-academy-2.png" alt="نمای نرم‌افزار آکادمی فوتبال" onclick="openImage(this)">
-                </div>
-            </article>
-
-        </div>
-    </div>
+</div>
+</div>
 </section>
-
-<!-- Research -->
 
 <section id="research">
-    <div class="container">
+<div class="container">
 
-        <h2 class="section-title">
-            <span data-fa="فعالیت‌های" data-en="Research">فعالیت‌های</span>
-            <span data-fa="پژوهشی" data-en="Activities">پژوهشی</span>
-        </h2>
+<h2 class="section-title">
+<span data-fa="فعالیت‌های پژوهشی" data-en="Research Activities">فعالیت‌های پژوهشی</span>
+</h2>
 
-        <div class="research-box">
-            <p data-fa="فعالیت‌های پژوهشی من بر مدیریت ورزشی، تحلیل داده‌های ورزشی، رفتار هواداران فوتبال، فناوری‌های نوین و کاربرد روش‌های کمی و داده‌محور در مطالعات ورزشی متمرکز است. همچنین در زمینه نگارش و انتشار مقالات علمی و توسعه ابزارهای نرم‌افزاری پژوهشی فعالیت دارم."
-               data-en="My research interests include sport management, sports data analysis, football fan behavior, emerging technologies, and the application of quantitative and data-driven methods in sports studies. I am also involved in academic writing, research publications, and the development of research software tools.">
-                فعالیت‌های پژوهشی من بر مدیریت ورزشی، تحلیل داده‌های ورزشی، رفتار هواداران فوتبال، فناوری‌های نوین و کاربرد روش‌های کمی و داده‌محور در مطالعات ورزشی متمرکز است. همچنین در زمینه نگارش و انتشار مقالات علمی و توسعه ابزارهای نرم‌افزاری پژوهشی فعالیت دارم.
-            </p>
-        </div>
+<div class="research-box">
+<p data-fa="فعالیت‌های پژوهشی من بر مدیریت ورزشی، تحلیل داده‌های ورزشی، رفتار هواداران فوتبال، فناوری‌های نوین و کاربرد روش‌های کمی و داده‌محور در مطالعات ورزشی متمرکز است. همچنین در زمینه نگارش و انتشار مقالات علمی و توسعه ابزارهای نرم‌افزاری پژوهشی فعالیت دارم."
+data-en="My research interests include sport management, sports data analysis, football fan behavior, emerging technologies, and quantitative and data-driven methods in sports studies. I am also involved in academic writing and research software development.">
+فعالیت‌های پژوهشی من بر مدیریت ورزشی، تحلیل داده‌های ورزشی، رفتار هواداران فوتبال، فناوری‌های نوین و کاربرد روش‌های کمی و داده‌محور در مطالعات ورزشی متمرکز است. همچنین در زمینه نگارش و انتشار مقالات علمی و توسعه ابزارهای نرم‌افزاری پژوهشی فعالیت دارم.
+</p>
+</div>
 
-    </div>
+</div>
 </section>
-
-<!-- Skills -->
 
 <section id="skills">
-    <div class="container">
+<div class="container">
 
-        <h2 class="section-title">
-            <span data-fa="مهارت‌ها و" data-en="Skills &">مهارت‌ها و</span>
-            <span data-fa="توانمندی‌ها" data-en="Expertise">توانمندی‌ها</span>
-        </h2>
+<h2 class="section-title">
+<span data-fa="مهارت‌ها و توانمندی‌ها" data-en="Skills & Expertise">مهارت‌ها و توانمندی‌ها</span>
+</h2>
 
-        <p class="section-intro"
-           data-fa="برخی از حوزه‌های تخصصی و مهارت‌های مورد استفاده در فعالیت‌های پژوهشی و نرم‌افزاری."
-           data-en="Selected areas of expertise used in my research and software development activities.">
-            برخی از حوزه‌های تخصصی و مهارت‌های مورد استفاده در فعالیت‌های پژوهشی و نرم‌افزاری.
-        </p>
+<p class="section-intro"
+data-fa="برخی از حوزه‌های تخصصی و مهارت‌های مورد استفاده در فعالیت‌های پژوهشی و نرم‌افزاری."
+data-en="Selected areas of expertise used in my research and software development activities.">
+برخی از حوزه‌های تخصصی و مهارت‌های مورد استفاده در فعالیت‌های پژوهشی و نرم‌افزاری.
+</p>
 
-        <div class="skills-grid">
-            <div class="skill" data-fa="مدیریت ورزشی" data-en="Sport Management">مدیریت ورزشی</div>
-            <div class="skill" data-fa="تحلیل داده" data-en="Data Analysis">تحلیل داده</div>
-            <div class="skill" data-fa="برنامه‌نویسی پایتون" data-en="Python Programming">برنامه‌نویسی پایتون</div>
-            <div class="skill" data-fa="پردازش زبان طبیعی" data-en="Natural Language Processing">پردازش زبان طبیعی</div>
-            <div class="skill" data-fa="تحلیل آماری" data-en="Statistical Analysis">تحلیل آماری</div>
-            <div class="skill" data-fa="توسعه نرم‌افزار" data-en="Software Development">توسعه نرم‌افزار</div>
-        </div>
+<div class="skills-grid">
+<div class="skill" data-fa="مدیریت ورزشی" data-en="Sport Management">مدیریت ورزشی</div>
+<div class="skill" data-fa="تحلیل داده" data-en="Data Analysis">تحلیل داده</div>
+<div class="skill" data-fa="برنامه‌نویسی پایتون" data-en="Python Programming">برنامه‌نویسی پایتون</div>
+<div class="skill" data-fa="پردازش زبان طبیعی" data-en="Natural Language Processing">پردازش زبان طبیعی</div>
+<div class="skill" data-fa="تحلیل آماری" data-en="Statistical Analysis">تحلیل آماری</div>
+<div class="skill" data-fa="توسعه نرم‌افزار" data-en="Software Development">توسعه نرم‌افزار</div>
+</div>
 
-    </div>
+</div>
 </section>
 
-<!-- Contact -->
-
 <section id="contact">
-    <div class="container">
+<div class="container">
 
-        <div class="contact-box">
+<div class="contact-box">
 
-            <h2 class="section-title"
-                data-fa="ارتباط و همکاری"
-                data-en="Contact & Collaboration">
-                ارتباط و همکاری
-            </h2>
+<h2 class="section-title"
+data-fa="ارتباط و همکاری"
+data-en="Contact & Collaboration">ارتباط و همکاری</h2>
 
-            <p data-fa="برای ارتباط علمی، پژوهشی و همکاری در زمینه توسعه نرم‌افزارهای ورزشی می‌توانید از طریق صفحه گیت‌هاب من اقدام کنید."
-               data-en="For academic, research, and sports software development collaborations, you can connect with me through my GitHub profile.">
-                برای ارتباط علمی، پژوهشی و همکاری در زمینه توسعه نرم‌افزارهای ورزشی می‌توانید از طریق صفحه گیت‌هاب من اقدام کنید.
-            </p>
+<p data-fa="برای ارتباط علمی، پژوهشی و همکاری در زمینه توسعه نرم‌افزارهای ورزشی می‌توانید از طریق ایمیل با من در تماس باشید."
+data-en="For academic, research, and sports software development collaborations, feel free to contact me by email.">
+برای ارتباط علمی، پژوهشی و همکاری در زمینه توسعه نرم‌افزارهای ورزشی می‌توانید از طریق ایمیل با من در تماس باشید.
+</p>
 
-            <a class="btn btn-primary"
-               href="https://github.com/mahyarghanbari"
-               target="_blank"
-               rel="noopener noreferrer"
-               data-fa="مشاهده صفحه گیت‌هاب"
-               data-en="Visit GitHub Profile">
-                مشاهده صفحه گیت‌هاب
-            </a>
+<a class="email-link" href="mailto:mahyarrghanbari@gmail.com">
+mahyarrghanbari@gmail.com
+</a>
 
-        </div>
+<br>
 
-    </div>
+<a class="btn btn-primary"
+href="mailto:mahyarrghanbari@gmail.com"
+data-fa="ارسال ایمیل"
+data-en="Send Email">ارسال ایمیل</a>
+
+<a class="btn btn-outline"
+href="https://github.com/mahyarghanbari"
+target="_blank"
+rel="noopener noreferrer"
+data-fa="صفحه گیت‌هاب"
+data-en="GitHub Profile">صفحه گیت‌هاب</a>
+
+</div>
+</div>
 </section>
 
 </main>
 
 <footer>
-    <div class="container">
-        <span data-fa="تمامی حقوق محفوظ است" data-en="All rights reserved">تمامی حقوق محفوظ است</span>
-        © <span id="year"></span>
-        <span data-fa="مهیار قنبری" data-en="Mahyar Ghanbari">مهیار قنبری</span>
-    </div>
+<div class="container">
+<span data-fa="مهیار قنبری | تمامی حقوق محفوظ است"
+data-en="Mahyar Ghanbari | All rights reserved">
+مهیار قنبری | تمامی حقوق محفوظ است
+</span>
+© <span id="year"></span>
+</div>
 </footer>
 
-<!-- Image viewer -->
-
 <div class="image-viewer" id="imageViewer" onclick="closeImage()">
-    <button class="close-viewer" aria-label="Close" onclick="closeImage()">×</button>
-    <img id="viewerImage" src="" alt="تصویر بزرگ‌شده">
+<button class="close-viewer" aria-label="Close" onclick="closeImage()">×</button>
+<img id="viewerImage" src="" alt="تصویر بزرگ‌شده">
 </div>
 
 <script>
-
-/* Language switch */
-
 let currentLanguage = "fa";
 
 function toggleLanguage() {
-
     currentLanguage = currentLanguage === "fa" ? "en" : "fa";
 
     document.documentElement.lang = currentLanguage;
     document.documentElement.dir = currentLanguage === "fa" ? "rtl" : "ltr";
-
     document.body.dir = currentLanguage === "fa" ? "rtl" : "ltr";
 
     document.querySelectorAll("[data-fa][data-en]").forEach(element => {
@@ -791,11 +753,9 @@ function toggleLanguage() {
         currentLanguage === "fa" ? "English" : "فارسی";
 
     document.title = currentLanguage === "fa"
-        ? "مهیار قنبری | پورتفولیو"
-        : "Mahyar Ghanbari | Portfolio";
+        ? "مهیار قنبری | پژوهشگر مدیریت ورزشی و توسعه‌دهنده نرم‌افزار"
+        : "Mahyar Ghanbari | Sport Management Researcher & Software Developer";
 }
-
-/* Image viewer */
 
 function openImage(image) {
     document.getElementById("viewerImage").src = image.src;
@@ -807,15 +767,10 @@ function closeImage() {
 }
 
 document.addEventListener("keydown", function(event) {
-    if (event.key === "Escape") {
-        closeImage();
-    }
+    if (event.key === "Escape") closeImage();
 });
 
-/* Current year */
-
 document.getElementById("year").textContent = new Date().getFullYear();
-
 </script>
 
 </body>
